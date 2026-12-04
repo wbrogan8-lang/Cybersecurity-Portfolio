@@ -95,3 +95,14 @@ This experience reinforced the importance of teamwork, communication, research, 
 I am continuing to develop my cybersecurity skills through SANS coursework, GIAC certification preparation, CTF competitions, and independent hands-on projects.
 
 This portfolio will be updated as I complete additional projects and training.
+## Splunk SIEM Home Lab
+
+I built a Splunk Enterprise home lab using Kali Linux to gain hands-on experience with security event monitoring, log analysis, SPL searches, dashboard creation, and alert configuration.
+
+- Generated and indexed 35 Linux log events.
+- Investigated failed authentication attempts.
+- Analyzed privileged user activity.
+- Created a six-panel security dashboard.
+- Configured a scheduled security alert.
+
+[View My Splunk SIEM Home Lab](https://github.com/wbrogan8-lang/splunk-siem-home-lab)
